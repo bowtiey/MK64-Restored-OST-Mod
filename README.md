@@ -4,6 +4,8 @@ A restored-soundtrack mod project for **Mario Kart 64: Recompiled v1.0.0**, targ
 
 > **Private testing download available below.** The mod now identifies itself in-game as **MK64 Restored OST Mod v1.0.0** and includes the supplied cover. This is the renamed v0.2.2 testing build, with the same playback and timing behavior—not a completed seamless-looping soundtrack. The repository remains private; no public GitHub Release has been published.
 
+> **This is NOT the final build.** This mod is still in development and may contain bugs or unfinished features. Future updates are planned to fix bugs, make changes, and improve the mod.
+
 ## Download
 
 ### [Download MK64 Restored OST Mod v1.0.0 ZIP](https://github.com/bowtiey/MK64-Restored-OST-Mod/raw/refs/heads/main/downloads/MK64_Restored_OST_Mod_v1.0.0.zip)

@@ -2,7 +2,17 @@
 
 A restored-soundtrack mod project for **Mario Kart 64: Recompiled v1.0.0**, targeting **Mac (Apple Silicon and Intel)** and **Windows x64**.
 
-> **Release preparation — no public download is available yet.** This repository is currently private. The title above is the planned public release name; the latest testing build still identifies itself as **v0.2.2 / Restored Music — Expanded Beta**. A finished v1.0.0 release has not been published.
+> **Private testing download available below.** The mod now identifies itself in-game as **MK64 Restored OST Mod v1.0.0** and includes the supplied cover. This is the renamed v0.2.2 testing build, with the same playback and timing behavior—not a completed seamless-looping soundtrack. The repository remains private; no public GitHub Release has been published.
+
+## Download
+
+### [Download MK64 Restored OST Mod v1.0.0 ZIP](https://github.com/bowtiey/MK64-Restored-OST-Mod/raw/refs/heads/main/downloads/MK64_Restored_OST_Mod_v1.0.0.zip)
+
+The supplied ZIP contains **Mac and Windows folders**, each with the actual `.nrm` and matching companion, plus source files. **It does not contain the FLAC recordings or the `mk64_restored_music` folder.** Keep your existing soundtrack folder; this download alone is not a complete first-time installation.
+
+Extract the ZIP, open the folder for your operating system, and copy its `.nrm` and companion directly into `mods`, replacing earlier versions. Keep `mk64_restored_music` beside them. The ZIP's older bundled instructions still mention v0.2.2 / Expanded Beta; use the updated name and instructions on this page.
+
+Repository access is required while this page is private.
 
 ## Music credits
 
@@ -42,11 +52,11 @@ The current testing build has **32 candidate recording mappings** covering menus
 3. Extract the package and select the files for your operating system.
 4. Put the `.nrm`, matching companion, and the whole `mk64_restored_music` folder directly into the game's actual `mods` folder, as shown below.
 5. Do **not** put their enclosing package folder into `mods`. The `.nrm` and companion must be side by side.
-6. Reopen the game and enable **Restored Music — Expanded Beta** (the current testing build's display name).
+6. Reopen the game and enable **MK64 Restored OST Mod v1.0.0**.
 
 ```text
 mods/
-  MK64_Restored_Music_v0.2.2.nrm
+  MK64_Restored_OST_Mod_v1.0.0.nrm
   mk64_restored_audio.dylib       # Mac; use .dll on Windows instead
   mk64_restored_music/
     01 - Main Theme.flac
@@ -57,7 +67,7 @@ Using the game's Install Mods button may copy only the `.nrm`; place the compani
 
 ### Updating from an earlier test
 
-Keep the existing `mk64_restored_music` folder. Replace the old `.nrm` and matching companion with the update's files, then fully restart the game. Small timing-update packages do not contain the soundtrack files and are not suitable as a first installation. The v0.2.1 companion is unchanged in v0.2.2; users already on v0.2.1 can replace only the `.nrm`.
+Keep the existing `mk64_restored_music` folder. Replace the old `.nrm` and matching companion with the update's files, then fully restart the game. Small timing-update packages do not contain the soundtrack files and are not suitable as a first installation. The v1.0.0 naming/cover revision uses the same companion as v0.2.1/v0.2.2; users already on either version can replace only the `.nrm`.
 
 ## Troubleshooting
 

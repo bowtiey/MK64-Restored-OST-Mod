@@ -8,9 +8,9 @@ A restored-soundtrack mod project for **Mario Kart 64: Recompiled v1.0.0**, targ
 
 ## Download
 
-### [Download MK64 Restored OST Mod v1.0.0 ZIP](https://github.com/bowtiey/MK64-Restored-OST-Mod/blob/main/downloads/MK64_Restored_OST_Mod_v1.0.0.zip)
+### [Download MK64 Restored OST Mod v1.0.0 ZIP](https://github.com/bowtiey/MK64-Restored-OST-Mod/releases/tag/v1.0.0)
 
-The link opens the ZIP's GitHub file page. While signed in to an account with repository access, use **Download raw file** (the downward-arrow download control) to save the ZIP. GitHub's raw-file server returned a 503 error during testing; if that happens again, retry later. Opening this page is not a guarantee that the raw-file service has recovered.
+The link opens the **v1.0.0 prerelease page**. Under **Assets**, select **MK64_Restored_OST_Mod_v1.0.0.zip**. The automatic **Source code (zip)** and **Source code (tar.gz)** entries are not the installation package. Sign in to an account with repository access while the repository remains private.
 
 The supplied ZIP contains **Mac and Windows folders**, each with the actual `.nrm` and matching companion, plus source files. **It does not contain the FLAC recordings or the `mk64_restored_music` folder.** Keep your existing soundtrack folder; this download alone is not a complete first-time installation.
 

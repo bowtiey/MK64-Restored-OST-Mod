@@ -14,7 +14,11 @@ Extract the ZIP, open the folder for your operating system, and copy its `.nrm` 
 
 Repository access is required while this page is private.
 
-## Music credits
+## Credits
+
+**Mod made by [bowtiey](https://github.com/bowtiey).**
+
+### Remastered music by Clouu
 
 **The remastered songs are by Clouu, not the creator of this mod.** This project integrates Clouu’s recordings into Mario Kart 64: Recompiled; it does not claim authorship of the remastered music.
 
@@ -45,25 +49,50 @@ The current testing build has **32 candidate recording mappings** covering menus
 
 **The `.nrm` alone is not a complete installation.** No game ROM or game executable is provided by this project.
 
-## Installation (current testing build)
+## Installation
 
-1. Fully quit the game.
-2. Remove or disable earlier Restored Music mods, including the Starting Line Prototype. Do not run multiple versions together.
-3. Extract the package and select the files for your operating system.
-4. Put the `.nrm`, matching companion, and the whole `mk64_restored_music` folder directly into the game's actual `mods` folder, as shown below.
-5. Do **not** put their enclosing package folder into `mods`. The `.nrm` and companion must be side by side.
-6. Reopen the game and enable **MK64 Restored OST Mod v1.0.0**.
+**Both platforms:** this ZIP contains the mod and companion files, but **no soundtrack files**. You must already have the `mk64_restored_music` folder containing the required FLAC recordings. Keep it unchanged. Fully quit the game and remove or disable older Restored Music NRMs before installing; do not enable two versions together.
+
+### macOS — Apple Silicon and Intel
+
+1. Download and extract the ZIP, then open **MK64 Restored OST Mod v1.0.0 → Mac**.
+2. Copy **`MK64_Restored_OST_Mod_v1.0.0.nrm`** and **`mk64_restored_audio.dylib`** directly into the game's actual `mods` folder, replacing earlier versions. Do not copy the enclosing Mac folder into `mods`.
+3. Keep your existing **`mk64_restored_music`** folder directly beside these two files.
+4. Start the game and enable **MK64 Restored OST Mod v1.0.0**.
+
+**macOS security warning:** macOS may block the downloaded companion because it is not Apple-notarized. If macOS shows a blocked-file warning, only approve it if you trust this download:
+
+1. After the warning appears, open **Apple menu → System Settings → Privacy & Security**.
+2. Scroll to **Security**. Look for the warning about the blocked file, and choose **Open Anyway** if available.
+3. Confirm the prompt and authenticate if requested, then fully quit and reopen the game. Apple says this option is available for about an hour after the attempt. See [Apple's security-override instructions](https://support.apple.com/guide/mac-help/open-an-app-by-overriding-security-settings-mh40617/mac).
+
+A companion-library loading error does not always produce an **Open Anyway** button. If no button appears, first confirm the `.dylib` is directly beside the NRM. For a trusted file, use the specific-file quarantine steps under Troubleshooting below. Do not disable Gatekeeper or bypass a warning that identifies malware.
 
 ```text
 mods/
   MK64_Restored_OST_Mod_v1.0.0.nrm
-  mk64_restored_audio.dylib       # Mac; use .dll on Windows instead
+  mk64_restored_audio.dylib
   mk64_restored_music/
-    01 - Main Theme.flac
-    ...the supplied soundtrack files...
+    ...required FLAC recordings...
 ```
 
-Using the game's Install Mods button may copy only the `.nrm`; place the companion and soundtrack folder yourself.
+### Windows — x64
+
+1. Download and extract the ZIP, then open **MK64 Restored OST Mod v1.0.0 → Windows**.
+2. Copy **`MK64_Restored_OST_Mod_v1.0.0.nrm`** and **`mk64_restored_audio.dll`** directly into the game's actual `mods` folder, replacing earlier versions. Do not copy the enclosing Windows folder into `mods`.
+3. Keep your existing **`mk64_restored_music`** folder directly beside these two files.
+4. If Windows blocks this trusted DLL, right-click it → **Properties** → select **Unblock**, if shown → **Apply**. Do not disable antivirus.
+5. Fully restart the game and enable **MK64 Restored OST Mod v1.0.0**.
+
+```text
+mods/
+  MK64_Restored_OST_Mod_v1.0.0.nrm
+  mk64_restored_audio.dll
+  mk64_restored_music/
+    ...required FLAC recordings...
+```
+
+Using the game's Install Mods button may copy only the `.nrm`; place the companion and soundtrack folder yourself. Neither platform can play restored music with the NRM alone.
 
 ### Updating from an earlier test
 
@@ -87,7 +116,7 @@ Keep the existing `mk64_restored_music` folder. Replace the old `.nrm` and match
 - The latest build passed **14 Python tests and the C game-hook test**. Tests cover decoding, finish delay, queued results advance, pause, restart, sound-effect isolation and fallback. Native companions were cross-compiled and checked; that is not a substitute for platform gameplay testing.
 - Linux delivery is not currently planned.
 
-## Credits and recording permissions
+## Framework credits and recording permissions
 
 Built using the official **MK64 Recomp Mod Template**, **RecompModTool**, and **dr_flac**, with the corresponding third-party notices retained in the source package.
 

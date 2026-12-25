@@ -1,0 +1,16 @@
+name: Attach supplied release ZIP
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Attach the verified supplied ZIP to v1.0.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/bowtiey/MK64-Restored-OST-Mod/git/blobs/f95cc93ecb0a85fbb1f07a16953638960f5fa799 --jq .content | base64 --decode > /tmp/MK64_Restored_OST_Mod_v1.0.0.zip
+          test "$(wc -c < /tmp/MK64_Restored_OST_Mod_v1.0.0.zip)" -eq 2742725
+          gh release upload v1.0.0 /tmp/MK64_Restored_OST_Mod_v1.0.0.zip --repo bowtiey/MK64-Restored-OST-Mod

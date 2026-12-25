@@ -4,6 +4,15 @@ A restored-soundtrack mod project for **Mario Kart 64: Recompiled v1.0.0**, targ
 
 > **Release preparation — no public download is available yet.** This repository is currently private. The title above is the planned public release name; the latest testing build still identifies itself as **v0.2.2 / Restored Music — Expanded Beta**. A finished v1.0.0 release has not been published.
 
+## Music credits
+
+**The remastered songs are by Clouu, not the creator of this mod.** This project integrates Clouu’s recordings into Mario Kart 64: Recompiled; it does not claim authorship of the remastered music.
+
+- [Clouu’s YouTube channel](https://www.youtube.com/@CloouMusic)
+- [Mario Kart 64 remasterings playlist](https://youtube.com/playlist?list=PLjgYLlBR8GBW5wRRuXleh7oIuiEMPDR_l&si=CuL8XQrvbuGIqYyU)
+
+Please support and credit Clouu for the remastered soundtrack. This credit does not imply endorsement or permission to redistribute the recordings.
+
 ## About the mod
 
 The mod plays restored FLAC recordings in response to the game's music requests, through the game's existing audio output. It is designed to preserve sound effects, game-controlled music changes, fades and pause behavior.
@@ -76,7 +85,7 @@ Built using the official **MK64 Recomp Mod Template**, **RecompModTool**, and **
 - [MK64 Recomp Mod Template](https://github.com/sonicdcer/MK64RecompModTemplate)
 - [N64Recomp / RecompModTool](https://github.com/N64Recomp/N64Recomp)
 
-Recording-creator credits and permission to redistribute the restored soundtrack must be confirmed before any soundtrack package is made public. No recording license is asserted here. This project is unofficial and is not affiliated with Nintendo.
+The remastered recording creator is credited above as Clouu. Permission to redistribute the restored soundtrack must still be confirmed before any soundtrack package is made public. No recording license is asserted here. This project is unofficial and is not affiliated with Nintendo.
 
 ## Planned public release
 

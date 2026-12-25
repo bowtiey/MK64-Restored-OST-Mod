@@ -2,7 +2,7 @@
 
 A restored-soundtrack mod project for **Mario Kart 64: Recompiled v1.0.0**, targeting **Mac (Apple Silicon and Intel)** and **Windows x64**.
 
-> **Private testing download available below.** The mod now identifies itself in-game as **MK64 Restored OST Mod v1.0.0** and includes the supplied cover. This is the renamed v0.2.2 testing build, with the same playback and timing behavior—not a completed seamless-looping soundtrack. The repository remains private; no public GitHub Release has been published.
+> **Public prerelease download available below.** The mod now identifies itself in-game as **MK64 Restored OST Mod v1.0.0** and includes the supplied cover. This is the renamed v0.2.2 testing build, with the same playback and timing behavior—not a completed seamless-looping soundtrack. The repository and v1.0.0 prerelease are now public.
 
 > **This is NOT the final build.** This mod is still in development and may contain bugs or unfinished features. Future updates are planned to fix bugs, make changes, and improve the mod.
 
@@ -10,13 +10,13 @@ A restored-soundtrack mod project for **Mario Kart 64: Recompiled v1.0.0**, targ
 
 ### [Download MK64 Restored OST Mod v1.0.0 ZIP](https://github.com/bowtiey/MK64-Restored-OST-Mod/releases/tag/v1.0.0)
 
-The link opens the **v1.0.0 prerelease page**. Under **Assets**, select **MK64_Restored_OST_Mod_v1.0.0.zip**. The automatic **Source code (zip)** and **Source code (tar.gz)** entries are not the installation package. Sign in to an account with repository access while the repository remains private.
+The link opens the **v1.0.0 prerelease page**. Under **Assets**, select **MK64_Restored_OST_Mod_v1.0.0.zip**. The automatic **Source code (zip)** and **Source code (tar.gz)** entries are not the installation package. No repository invitation is required.
 
 The supplied ZIP contains **Mac and Windows folders**, each with the actual `.nrm` and matching companion, plus source files. **It does not contain the FLAC recordings or the `mk64_restored_music` folder.** Keep your existing soundtrack folder; this download alone is not a complete first-time installation.
 
 Extract the ZIP, open the folder for your operating system, and copy its `.nrm` and companion directly into `mods`, replacing earlier versions. Keep `mk64_restored_music` beside them. The ZIP's older bundled instructions still mention v0.2.2 / Expanded Beta; use the updated name and instructions on this page.
 
-Repository access is required while this page is private.
+The release page and ZIP are publicly accessible.
 
 ## Credits
 
@@ -130,6 +130,6 @@ Built using the official **MK64 Recomp Mod Template**, **RecompModTool**, and **
 
 The remastered recording creator is credited above as Clouu. Permission to redistribute the restored soundtrack must still be confirmed before any soundtrack package is made public. No recording license is asserted here. This project is unofficial and is not affiliated with Nintendo.
 
-## Planned public release
+## Future development and mod listing
 
-Before publication: confirm the latest in-game timing, complete creator credits and redistribution permissions, and prepare full Mac/Windows installation packages with consistent release naming. Inclusion on the MK64 Recomp mods page requires a separate registry submission and maintainer approval; this repository is not listed there yet.
+Future work includes confirming the latest in-game timing and preparing complete first-time installation instructions. Permission to redistribute recordings must be confirmed before any package containing the soundtrack is published; the current download contains no FLAC recordings. Inclusion on the MK64 Recomp mods page requires a separate registry submission and maintainer approval; this repository is not listed there yet.
